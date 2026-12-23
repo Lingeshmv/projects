@@ -1,0 +1,10 @@
+{
+  "name": "Project ratings",
+  "dataColors": ["#DC3C3D", "#FBB315", "#0AAC23", "#7F8589", "#FF7257", "#9FD6E6"],
+  "background": "#FFFFFF",
+  "foreground": "#121416",
+  "tableAccent": "#FF7257",
+  "good": "#0AAC23",
+  "neutral": "#FBB315",
+  "bad": "#DC3C3D"
+}

@@ -1,0 +1,403 @@
+project_id,year,project,department,category,rating,start_date,end_date,end_date_is_range,year_plan_m,year_forecast_m,lifetime_cost_m,budget_difference_pct
+CO_0133_2223-Q1,March 2025,Government Hubs and Whitehall Campus Programme,Cabinet Office,Service change,Amber,2015-05-01,2030-03-31,False,166.9,145.56,558.0,-12.8
+CO_0438_2425-Q3,March 2025,Manchester Digital Campus,Cabinet Office,Service change,Amber,2025-04-05,2030-12-27,False,0.0,0.0,1443.7,
+CO_0029_2021-Q4,March 2025,Workplace Services Transformation Programme,Cabinet Office,Service change,Amber,2020-07-01,2025-04-30,True,94.46,87.37,1059.0,-7.5
+CO_0024_2021-Q2,March 2025,Civil Service Pensions 2015 Remedy,Cabinet Office,Service change,Red,2020-05-20,2024-06-30,False,11.5,13.5,50.5,17.4
+CO_0281_2324-Q2,March 2025,ATS Transformation,Cabinet Office,Service change,Amber,2022-01-01,2027-09-30,False,3.54,3.92,42.12,10.7
+CO_0027_2021-Q4,March 2025,Future Service Programme,Cabinet Office,Technology,Amber,2020-10-01,2026-09-30,True,21.5,21.5,239.0,0.0
+CO_0120_2223-Q1,March 2025,Transforming Public Procurement,Cabinet Office,Service change,Green,2021-01-01,2026-03-31,False,10.35,8.98,31.5,-13.2
+CO_0176_2223-Q3,March 2025,Falcon Programme,Cabinet Office,Service change,Red,2022-05-01,2026-03-31,True,7.2,6.78,23.7,-5.8
+CO_0210_2223-Q4,March 2025,ROSA Renewal Project,Cabinet Office,Technology,Green,2022-04-01,2025-03-31,False,13.6,13.6,51.0,0.0
+BEIS_0090_2122-Q4,March 2025,Automotive Transformation Fund (ATF),Business and Trade,Infrastructure,Amber,2020-07-31,2025-03-31,True,260.0,162.14,671.0,-37.6
+DBT_0293_2324-Q3,March 2025,Post Office - New IT System,Business and Trade,Technology,Not published,,,False,,,,
+DCMS_0254_2324-Q1,March 2025,British Museum - Energy Centre Programme (ECP),"Culture, Media and Sport",Infrastructure,Green,2022-04-01,2029-12-31,False,36.2,12.3,209.0,-66.0
+DCMS_0118_2223-Q1,March 2025,Youth Investment Fund,"Culture, Media and Sport",Infrastructure,Amber,2022-04-01,2026-03-31,False,234.62,225.71,310.0,-3.8
+DCMS_0013_1819-Q3,March 2025,4th National Lottery Licence,"Culture, Media and Sport",Service change,Red,2018-11-16,2025-12-31,False,17.0,16.37,154.85,-3.7
+DCMS_0321_2324-Q3,March 2025,Euro 2028,"Culture, Media and Sport",Service change,Amber,2023-10-10,2030-03-31,False,,,,
+DCMS_0018_2021-Q3,March 2025,Natural History Museum Unlocked,"Culture, Media and Sport",Infrastructure,Amber,2019-05-15,2031-09-30,False,23.76,23.32,221.0,-1.9
+DEFRA_0190_2223-Q3,March 2025,Terrestrial Natural Capital Ecosystem Assessment,"Environment, Food and Rural Affairs",Service change,Amber,2021-04-01,2029-03-31,True,56.69,55.44,,-2.2
+DEFRA_0040_2122-Q3,March 2025,"Collections, Packaging and Reforms Programme","Environment, Food and Rural Affairs",Service change,Amber,2018-04-02,2028-05-01,False,132.0,132.0,1192.18,0.0
+DEFRA_0348_2324-Q4,March 2025,Livestock Information Transformation Programme,"Environment, Food and Rural Affairs",Service change,Amber,2022-01-25,,False,67.19,72.4,478.08,7.8
+DEFRA_0014_2021-Q4,March 2025,NO2 Programme,"Environment, Food and Rural Affairs",Infrastructure,Red,2016-01-01,2027-12-31,False,12.4,8.4,883.0,-32.3
+DEFRA_0016_2122-Q1,March 2025,"Biosecurity, Borders and Trade Programme","Environment, Food and Rural Affairs",Service change,Amber,2021-01-01,2025-03-31,False,122.23,104.23,,-14.7
+DEFRA_0008_2021-Q1,March 2025,Farming and Countryside Programme,"Environment, Food and Rural Affairs",Service change,Red,2017-05-01,2028-12-31,False,2824.17,3005.67,24875.0,6.4
+DEFRA_0007_2021-Q1,March 2025,National Biosecurity Centre (Weybridge),"Environment, Food and Rural Affairs",Infrastructure,Amber,2021-04-01,2036-09-30,False,74.9,50.1,,-33.1
+DEFRA_0015_2122-Q1,March 2025,Northern Ireland,"Environment, Food and Rural Affairs",Service change,Amber,2021-01-01,2026-03-31,False,178.1,178.1,544.46,0.0
+DEFRA_0013_2021-Q4,March 2025,Nature for Climate Fund,"Environment, Food and Rural Affairs",Infrastructure,Red,2020-04-01,2025-06-27,True,287.36,287.36,928.0,0.0
+DEFRA_0349_2324-Q4,March 2025,Cefas Infrastructure to Support Future Delivery at Sea,"Environment, Food and Rural Affairs",Service change,Not published,2022-04-01,2031-06-30,True,,,,
+DEFRA_0236_2324-Q1,March 2025,Flood and Coastal Erosion Risk Management,"Environment, Food and Rural Affairs",Infrastructure,Amber,2020-04-01,2026-03-31,False,1022.0,1022.0,4613.0,0.0
+DESNZ_0471_2425-Q4,March 2025,Warm Homes: Local Grant,Energy Security and Net Zero,Technology,Not published,2024-09-05,2028-09-01,False,,,,
+BEIS_0007_2021-Q3,March 2025,Replacement Analytical Project,Energy Security and Net Zero,Infrastructure,Red,2016-09-26,2032-10-30,False,9.95,9.24,737.26,-7.1
+BEIS_0009_2021-Q3,March 2025,SIXEP Continuity Plant,Energy Security and Net Zero,Infrastructure,Green,2013-05-25,2031-01-23,False,126.75,161.83,1092.97,27.7
+DECC_0005_1112-Q1,March 2025,Geological Disposal Facility,Energy Security and Net Zero,Infrastructure,Red,2008-06-30,2050-03-31,False,83.33,75.19,,-9.8
+BEIS_0233_2223-Q4,March 2025,Great British Nuclear,Energy Security and Net Zero,Infrastructure,Not published,,,False,,,,
+DESNZ_0333_2324-Q4,March 2025,Review of Electricity Market Arrangements (REMA),Energy Security and Net Zero,Service change,Amber,2024-02-05,2035-12-31,False,9.67,9.34,,-3.4
+DESNZ_0375_2425-Q1,March 2025,Boiler Upgrade Scheme,Energy Security and Net Zero,Infrastructure,Amber,2022-04-01,2026-03-31,True,160.0,211.1,794.4,31.9
+DESNZ_0334_2324-Q3,March 2025,Hydrogen Allocation Round 1 (HAR1),Energy Security and Net Zero,Infrastructure,Amber,2022-07-20,2042-06-30,False,50.5,0.0,2366.0,-100.0
+DESNZ_0457_2425-Q3,March 2025,HyNet Anchor,Energy Security and Net Zero,Infrastructure,Not published,,,False,,,,
+DECC_0010_1112-Q1,March 2025,Smart Metering Implementation Programme,Energy Security and Net Zero,Infrastructure,Amber,2009-12-02,2030-12-31,False,1320.98,1320.98,20177.0,0.0
+BEIS_0001_2122-Q2,March 2025,Low Cost Nuclear Programme (Rolls Royce SMRs Challenge),Energy Security and Net Zero,Infrastructure,Green,2021-05-01,2025-03-31,False,211.36,197.2,468.0,-6.7
+BEIS_0014_2021-Q4,March 2025,Social Housing Decarbonisation Fund,Energy Security and Net Zero,Infrastructure,Amber,2020-09-09,2028-10-01,False,515.96,472.4,2206.0,-8.4
+BEIS_0241_2324-Q1,March 2025,BEPPS2,Energy Security and Net Zero,Infrastructure,Green,2017-11-01,2035-06-30,False,38.71,35.74,747.34,-7.7
+DESNZ_0458_2425-Q3,March 2025,East Coast Cluster Anchor (ECC),Energy Security and Net Zero,Infrastructure,Not published,,,False,,,,
+DESNZ_0295_2324-Q3,March 2025,Home Upgrade Grant and Local Authority Delivery (HULA) schemes,Energy Security and Net Zero,Service change,Amber,2020-03-01,2025-09-01,False,163.35,168.04,1307.0,2.9
+BEIS_0008_2021-Q3,March 2025,Sellafield Product and Residue Store Retreatment Plant Project,Energy Security and Net Zero,Infrastructure,Green,2012-03-01,2030-04-01,False,256.87,221.92,1471.12,-13.6
+BEIS_0153_2223-Q2,March 2025,Spherical Tokamak for Energy Production,Energy Security and Net Zero,Infrastructure,Amber,2018-07-16,2045-04-01,True,67.4,67.23,,-0.3
+BEIS_0019_2122-Q1,March 2025,New Nuclear Project (Sizewell C),Energy Security and Net Zero,Infrastructure,Not published,,,False,,,,
+BEIS_0013_2021-Q4,March 2025,Public Sector Decarbonisation Scheme,Energy Security and Net Zero,Infrastructure,Amber,2020-07-08,2028-03-31,False,433.8,404.9,3836.29,-6.7
+BEIS_0115_2223-Q1,March 2025,Green Heat Network Fund,Energy Security and Net Zero,Infrastructure,Green,2022-03-07,2030-03-31,True,103.6,127.22,701.63,22.8
+DHSC_0252_2324-Q1,March 2025,Federated Data Platform,Health and Social Care,Service change,Green,2022-04-01,2032-03-31,False,122.0,101.0,1042.0,-17.2
+DHSC_0253_2324-Q1,March 2025,Data for Research and Development (R&D),Health and Social Care,Service change,Amber,2022-01-01,2025-03-31,False,82.91,75.85,206.34,-8.5
+DHSC_0069_2021-Q4,March 2025,NHS Digital Transformation of Screening,Health and Social Care,Service change,Amber,2022-04-01,2033-03-31,False,25.0,24.8,106.69,-0.8
+DOH_0017_1112-Q1,March 2025,PHE Science Hub,Health and Social Care,Infrastructure,Not published,,,False,,,,
+DHSC_0041_2122-Q3,March 2025,Future NHS Workforce Solution Transformation Programme,Health and Social Care,Technology,Green,2020-11-23,2031-01-31,False,16.41,9.95,,-39.4
+DHSC_0096_2122-Q4,March 2025,Digitising Social Care,Health and Social Care,Service change,Green,2021-04-01,2025-03-31,False,62.0,46.0,598.0,-25.8
+DHSC_0067_2021-Q3,March 2025,Integrated Single Financial Environment,Health and Social Care,Technology,Amber,2018-08-01,2024-10-31,False,18.99,10.17,208.98,-46.4
+DHSC_0066_2021-Q2,March 2025,New Hospital Programme,Health and Social Care,Infrastructure,Amber,2021-01-01,2046-04-05,False,1660.0,762.0,60008.0,-54.1
+DHSC_0071_2122-Q1,March 2025,Frontline Digitisation,Health and Social Care,Technology,Amber,2022-04-01,2026-03-31,False,510.0,469.0,2035.2,-8.0
+DHSC_0243_2324-Q1,March 2025,Moderna Strategic Partnership Programme,Health and Social Care,Infrastructure,Amber,2022-12-22,,False,,,,
+DCMS_0107_2223-Q1,March 2025,Open Networks Programme,"Science, Innovation and Technology",Infrastructure,Green,2021-09-01,2025-03-31,False,98.4,100.5,325.0,2.1
+BEIS_0005_1920-Q4,March 2025,Met Office Supercomputer Programme,"Science, Innovation and Technology",Technology,Amber,2018-01-01,2032-07-11,False,95.23,100.25,1242.0,5.3
+BEIS_0079_2122-Q4,March 2025,Matrix Cluster Transformation Programme,"Science, Innovation and Technology",Service change,Amber,2022-04-01,2027-11-30,False,48.24,51.0,938.0,5.7
+CO_0014_2122-Q2,March 2025,National Underground Asset Register (NUAR),"Science, Innovation and Technology",Service change,Amber,2021-08-09,2026-03-31,False,11.54,11.16,42.6,-3.3
+CO_0033_2122-Q1,March 2025,GOV.UK One Login,"Science, Innovation and Technology",Technology,Amber,2021-01-04,2028-03-31,False,133.7,129.91,342.19,-2.8
+DCMS_0019_2021-Q4,March 2025,Project Gigabit,"Science, Innovation and Technology",Infrastructure,Amber,2021-04-01,2030-12-31,False,423.3,149.3,5404.0,-64.7
+DCMS_0020_2122-Q1,March 2025,Shared Rural Network,"Science, Innovation and Technology",Infrastructure,Amber,2020-03-11,2040-03-11,False,95.4,33.3,512.0,-65.1
+DWP_0009_1112-Q1,March 2025,Continuing the Move to Universal Credit,Work and Pensions,Service change,Green,2011-11-17,2025-03-31,True,2174.07,2128.51,17305.0,-2.1
+DWP_0008_2122-Q2,March 2025,Building Safety Regulator,Work and Pensions,Service change,Green,2021-03-01,2025-03-31,True,909.74,824.74,,-9.3
+DWP_0013_2122-Q2,March 2025,Workplace Transformation,Work and Pensions,Service change,Amber,2020-07-01,2030-03-31,False,196.17,113.45,3506.7,-42.2
+DWP_0304_2324-Q3,March 2025,Connect to Work,Work and Pensions,Service change,Amber,2023-04-01,2030-03-31,False,73.8,68.9,1373.8,-6.6
+DWP_0217_2223-Q4,March 2025,Service Modernisation Programme,Work and Pensions,Service change,Amber,2022-04-01,2033-03-31,True,88.36,95.62,763.61,8.2
+DWP_0028_1819-Q3,March 2025,Health Transformation Programme,Work and Pensions,Service change,Amber,2018-03-28,2029-09-28,False,367.42,434.73,2987.05,18.3
+DWP_0042_2122-Q3,March 2025,Synergy Programme,Work and Pensions,Service change,Red,2021-04-01,2028-12-29,False,104.49,83.11,2450.59,-20.5
+DWP_0029_2021-Q4,March 2025,Pensions Dashboard Programme,Work and Pensions,Technology,Amber,2019-04-01,2027-03-31,False,26.1,28.1,,7.7
+DFE_0015_2021-Q3,March 2025,FE Capital Transformation,Education,Infrastructure,Amber,2020-04-01,2026-03-31,False,,,,
+DFE_0018_2021-Q3,March 2025,School Rebuilding Programme,Education,Infrastructure,Amber,2020-06-29,,False,,,,
+DFE_0109_2223-Q1,March 2025,Lifelong Learning Entitlement,Education,Service change,Amber,2020-09-30,,False,,,,
+DFE_0014_2021-Q2,March 2025,Teacher Development Reform Programme,Education,Service change,Green,2018-11-01,2026-02-12,True,209.23,188.39,940.46,-10.0
+DFE_0173_2223-Q2,March 2025,Higher Technical Education,Education,Service change,Amber,2019-10-01,2025-05-30,True,27.9,4.7,176.0,-83.2
+DFE_0020_2021-Q4,March 2025,National Tutoring Programme,Education,Service change,Green,2020-07-01,2025-03-31,False,66.1,69.5,1125.0,5.1
+DFE_0017_2021-Q3,March 2025,Skills Bootcamps,Education,Service change,Amber,2020-04-01,2026-05-29,False,233.9,227.2,785.55,-2.9
+DFE_0010_1819-Q1,March 2025,T-Levels,Education,Service change,Amber,2016-10-25,2028-09-01,False,351.6,268.9,1653.3,-23.5
+DFE_0272_2324-Q2,March 2025,Early Years Childcare Reform Programme,Education,Service change,Amber,2023-03-16,2028-12-01,False,2200.0,2200.0,15135.0,0.0
+DFT_0139_2223-Q1,March 2025,Redevelopment Euston Conventional Station (RECS),Transport,Infrastructure,Not published,,,False,12.89,12.89,,0.0
+DFT_0031_1819-Q1,March 2025,A428 Black Cat to Caxton Gibbet,Transport,Infrastructure,Green,2015-04-01,,False,245.32,237.92,,-3.0
+DFT_0033_1819-Q1,March 2025,East Coast Mainline Programme,Transport,Infrastructure,Amber,2014-04-01,2026-06-02,False,25.65,24.0,1040.0,-6.4
+DFT_0037_1920-Q3,March 2025,Transpennine Route Upgrade,Transport,Infrastructure,Amber,2017-07-01,2041-10-17,False,848.82,843.99,11056.0,-0.6
+DFT_0044_2021-Q2,March 2025,A417 Air Balloon,Transport,Infrastructure,Green,2015-04-01,2027-08-31,False,161.6,128.31,535.0,-20.6
+DFT_0040_2021-Q1,March 2025,HS2 Phase I,Transport,Infrastructure,Red,2009-01-14,,False,4488.4,4488.4,,0.0
+DFT_0022_1415-Q4,March 2025,Lower Thames Crossing,Transport,Infrastructure,Amber,2014-05-30,2034-04-20,False,203.0,203.0,8950.0,0.0
+DFT_0439_2425-Q3,March 2025,Public Ownership Transition Programme,Transport,Service change,Amber,,2027-12-31,False,3.9,5.5,36.6,41.0
+DFT_0020_2122-Q2,March 2025,Rail Sector Transformation Programme,Transport,Service change,Amber,2024-09-30,,False,,,,
+DFT_0048_2021-Q3,March 2025,2nd Generation UK Search and Rescue Aviation,Transport,Service change,Amber,2019-12-16,2026-12-31,False,,,1959.0,
+DFT_0141_2223-Q1,March 2025,Northern Powerhouse Rail,Transport,Infrastructure,Red,2016-06-01,2045-12-29,False,131.61,80.59,30600.0,-38.8
+DFT_0039_2122-Q3,March 2025,Midland Main Line Electrification (MMLE) Programme,Transport,Infrastructure,Amber,2022-01-21,2032-12-31,False,41.0,31.0,1468.0,-24.4
+DFT_0054_2122-Q1,March 2025,Rapid Charging Fund,Transport,Infrastructure,Not published,2020-11-25,2028-04-30,False,33.0,4.5,,-86.4
+DFT_0034_1920-Q2,March 2025,A12 Chelmsford to A120 Widening,Transport,Infrastructure,Amber,2015-04-01,,False,40.5,12.74,,-68.5
+DFT_0052_2122-Q1,March 2025,East West Rail Connection State 2 and 3,Transport,Infrastructure,Amber,2014-08-01,2030-10-09,False,175.29,90.15,3970.0,-48.6
+DFT_0047_2021-Q3,March 2025,A66,Transport,Infrastructure,Amber,2017-07-05,,False,85.5,85.5,,0.0
+DFT_0043_2021-Q2,March 2025,Midlands Rail Hub,Transport,Infrastructure,Amber,2017-04-01,2040-12-31,False,5.13,4.65,1569.0,-9.4
+DFT_0038_1920-Q4,March 2025,East Coast Digital Programme,Transport,Infrastructure,Amber,2017-05-01,2030-10-14,False,365.2,271.8,3465.4,-25.6
+DFT_0046_2021-Q2,March 2025,East West Rail Connection State 1,Transport,Infrastructure,Amber,2011-11-30,2025-09-01,False,124.82,117.86,1353.0,-5.6
+FCO_0010_1617-Q3,March 2025,Echo 2 Programme,Foreign Office,Technology,Green,2015-09-01,2025-03-05,True,37.9,37.9,,0.0
+FCO_0216_2223-Q4,March 2025,"Tokyo New Build, Remodelling and Refurbishment",Foreign Office,Infrastructure,Amber,2022-06-01,2031-12-01,False,4.0,4.0,101.0,0.0
+BIS_0015_1516-Q1,March 2025,Local Land Charges (LLC) Programme,Land Registry,Service change,Amber,2014-03-01,2027-03-31,False,57.95,29.46,331.0,-49.2
+HMRC_0029_2021-Q3,March 2025,Trader Support Service,HMRC,Service change,Green,2020-06-29,2025-06-30,False,123.6,88.19,711.5,-28.6
+HMRC_0164_2223-Q3,March 2025,HMRC Northern Ireland Delivery Programme,HMRC,Technology,Amber,2022-04-01,2027-03-31,False,180.8,195.69,573.05,8.2
+HMRC_0015_1617-Q1,March 2025,Building Our Future Locations Programme,HMRC,Service change,Amber,2016-01-05,2031-04-05,False,201.64,196.48,2884.0,-2.6
+HMRC_0017_1617-Q2,March 2025,Making Tax Digital,HMRC,Technology,Amber,2016-04-01,2029-03-31,False,125.94,126.27,1439.03,0.3
+HMRC_0159_2223-Q2,March 2025,Single Customs Platform,HMRC,Technology,Amber,2022-04-04,2027-03-31,False,115.0,114.9,,-0.1
+HMRC_0031_2122-Q3,March 2025,Unity Programme,HMRC,Service change,Amber,2021-02-01,2027-12-31,False,44.02,35.91,259.0,-18.4
+HMRC_0292_2324-Q3,March 2025,Enterprise Tax Management Platform (ETMP),HMRC,Service change,Amber,2022-07-29,2030-03-31,False,10.0,9.28,443.9,-7.2
+HMT_0004_2021-Q2,March 2025,NS&I Transformation,Treasury,Service change,Red,2019-06-03,2028-03-31,False,342.8,329.9,2955.6,-3.8
+HO_0285_2324-Q2,March 2025,Manston Transformation Programme,Home Office,Service change,Amber,2023-01-31,2029-03-31,False,12.91,11.04,987.31,-14.5
+HO_0286_2324-Q2,March 2025,Asylum Support Accommodation Programme,Home Office,Service change,Amber,2022-07-15,2030-06-14,False,4.58,3.92,72079.0,-14.4
+HO_0183_2223-Q3,March 2025,Asylum Transformation Programme,Home Office,Service change,Amber,2022-09-01,2027-03-31,False,88.5,40.1,362.0,-54.7
+HO_0149_2223-Q2,March 2025,Accommodation Programme (Non Detained) (APND),Home Office,Service change,Amber,2022-01-28,2027-03-31,False,322.33,82.57,2492.43,-74.4
+HO_0332_2324-Q4,March 2025,National Strategic Automatic Number Plate Recognition Platform (NSAP),Home Office,Service change,Amber,2023-03-01,2028-03-30,False,43.46,29.86,538.9,-31.3
+HO_0045_2122-Q1,March 2025,Fraud and Cyber Crime Reporting and Analysis Service,Home Office,Service change,Red,2020-09-01,2025-11-28,False,27.48,33.0,182.72,20.1
+HO_0029_1314-Q4,March 2025,Immigration Platform Technologies (IPT),Home Office,Technology,Amber,2013-04-01,2025-05-15,True,67.69,74.44,807.49,10.0
+HO_0150_2223-Q2,March 2025,Maritime Capabilities Replacement Programme,Home Office,Service change,Not published,,,False,,,,
+HO_0047_2122-Q1,March 2025,Radiological and Nuclear Change Programme (RNCP),Home Office,Service change,Not published,,,False,,,,
+HO_0039_1920-Q4,March 2025,Future Border and Immigration System Programme (FBIS),Home Office,Service change,Amber,2018-04-01,2027-03-31,False,579.0,457.4,4536.0,-21.0
+HO_0043_2021-Q4,March 2025,Future Suppliers Services,Home Office,Service change,Green,2020-04-01,2025-05-30,False,154.54,138.55,528.98,-10.3
+HO_0330_2324-Q4,March 2025,Immigration Removal Centre (IRC) Expansion Programme,Home Office,Infrastructure,Amber,,,False,,,,
+HO_0373_2425-Q1,March 2025,Civil Registration Service Transformation (CReST),Home Office,Service change,Amber,2024-04-26,2030-03-29,False,28.07,28.66,235.66,2.1
+HO_0016_1213-Q1,March 2025,Emergency Services Mobile Communications,Home Office,Technology,Amber,2011-06-01,2030-05-01,True,349.74,349.74,19180.0,0.0
+HO_0033_1415-Q3,March 2025,Home Office Biometrics (HOB) Programme,Home Office,Technology,Amber,2014-04-01,2026-12-31,False,89.5,98.8,1550.0,10.4
+HO_0042_2021-Q3,March 2025,Cerberus,Home Office,Service change,Amber,2019-10-01,2030-03-31,False,47.18,27.88,240.97,-40.9
+HO_0228_2223-Q4,March 2025,Anti-Money Laundering and Asset Recovery (AMLAR),Home Office,Service change,Green,2023-04-01,2026-03-31,False,26.6,26.6,414.2,0.0
+HO_0331_2324-Q4,March 2025,Police National Database (PND),Home Office,Technology,Red,2024-01-18,2026-03-31,False,77.93,55.66,387.64,-28.6
+HO_0036_1617-Q2,March 2025,Law Enforcement Data Service,Home Office,Technology,Amber,2014-04-01,2026-03-31,False,187.12,123.39,905.07,-34.1
+HO_0044_2021-Q4,March 2025,Passport Transformation Programme,Home Office,Service change,Amber,2016-04-01,2025-07-31,True,86.12,85.65,1010.06,-0.5
+HO_0229_2223-Q4,March 2025,Fraud Reform,Home Office,Service change,Green,2022-04-01,2025-03-31,False,31.2,31.8,431.4,1.9
+MHCLG_0005_2021-Q4,March 2025,UK Holocaust Memorial and Learning Centre,Housing and Communities,Infrastructure,Red,2015-01-27,,False,3.37,1.79,142.88,-46.9
+MHCLG_0004_2021-Q4,March 2025,Housing Infrastructure Fund,Housing and Communities,Infrastructure,Amber,2016-12-30,2028-03-31,False,744.8,740.0,4263.7,-0.6
+MHCLG_0007_2122-Q1,March 2025,Towns Fund,Housing and Communities,Infrastructure,Amber,2018-12-01,2026-03-30,True,556.4,516.3,3106.0,-7.2
+DLUHC_0138_2223-Q1,March 2025,Affordable Homes Programme (AHP),Housing and Communities,Infrastructure,Amber,2021-04-01,2030-03-31,True,2792.17,2933.2,12337.0,5.1
+CO_0025_2021-Q3,March 2025,Electoral Integrity Programme,Housing and Communities,Service change,Green,2017-01-11,2025-03-31,True,37.92,36.38,388.0,-4.1
+DLUHC_0181_2223-Q3,March 2025,Digital Planning Programme,Housing and Communities,Service change,Amber,2020-09-01,2027-03-30,False,37.13,31.09,148.34,-16.3
+MHCLG_0001_1920-Q3,March 2025,Grenfell Site and Programme,Housing and Communities,Infrastructure,Amber,2019-07-15,2031-03-31,False,,,,
+DLUHC_0364_2324-Q4,March 2025,"Brownfield, Infrastructure & Land (BIL)",Housing and Communities,Infrastructure,Amber,2023-07-24,2029-03-31,True,275.58,242.1,1497.79,-12.1
+MHCLG_0017_2122-Q2,March 2025,Levelling Up Fund,Housing and Communities,Infrastructure,Amber,2021-03-03,2028-03-31,False,1064.0,1020.0,4799.75,-4.1
+DLUHC_0250_2324-Q1,March 2025,Remediation Portfolio,Housing and Communities,Infrastructure,Amber,2023-06-26,2036-03-31,False,517.3,437.7,9915.0,-15.4
+DLUHC_0135_2223-Q1,March 2025,Levelling Up Home Building Fund,Housing and Communities,Infrastructure,Green,2020-11-25,2032-03-31,False,216.94,257.8,2076.0,18.8
+MHCLG_0008_2122-Q1,March 2025,Freeports,Housing and Communities,Infrastructure,Amber,2019-02-08,2027-12-31,False,87.28,87.28,256.3,0.0
+MOD_0001_1112-Q1,March 2025,A400M,Defence,Military,Amber,1997-07-01,2028-12-31,False,348.18,300.93,4111.81,-13.6
+MOD_0009_2122-Q2,March 2025,Chinook Capability Sustainment Programme (CSP),Defence,Military,Amber,2017-03-31,2030-12-31,False,314.44,274.75,1913.51,-12.6
+MOD_0139_2122-Q1,March 2025,Future Cruise Anti Ship Weapon (FCASW),Defence,Military,Amber,2017-07-01,2043-04-30,False,227.76,185.03,,-18.8
+MOD_0126_2021-Q4,March 2025,Next Generation (Fixed) Communication Network,Defence,Military,Amber,2021-04-28,2030-12-11,False,304.82,244.46,,-19.8
+MOD_0122_2021-Q4,March 2025,Future Combat Air System,Defence,Military,Red,2019-04-26,,False,1261.9,1238.2,,-1.9
+MOD_0141_2122-Q1,March 2025,Brimstone 3,Defence,Military,Amber,2017-03-27,2028-12-31,False,,,,
+MOD_0247_2324-Q1,March 2025,Future Materials Campus,Defence,Military,Not published,2023-08-16,,False,510.03,406.19,,-20.4
+MOD_0076_1213-Q1,March 2025,Astute Boats 1-7,Defence,Military,Amber,1997-03-17,,False,353.05,329.7,11571.12,-6.6
+MOD_0110_1718-Q1,March 2025,MODNET Evolve,Defence,Military,Amber,2016-02-29,,False,60.93,43.99,370.68,-27.8
+MOD_0011_2122-Q2,March 2025,Submarine Waterfront Infrastructure Future,Defence,Infrastructure,Red,2016-12-31,,False,536.37,382.82,,-28.6
+MOD_0124_2021-Q4,March 2025,Mine Hunting Capability,Defence,Military,Red,2014-10-01,2034-03-31,False,,,,
+MOD_0118_1718-Q3,March 2025,Clyde Infrastructure,Defence,Military,Amber,2015-09-07,2032-04-01,True,140.06,148.03,,5.7
+MOD_0138_2122-Q1,March 2025,Sea Venom,Defence,Military,Green,2014-03-03,2029-12-21,False,,,,
+MOD_0115_1718-Q2,March 2025,Mechanised Infantry Programme,Defence,Military,Amber,2017-10-27,2033-03-31,False,406.66,297.93,7009.3,-26.7
+MOD_0320_2324-Q3,March 2025,Multi Role Strike Ship,Defence,Military,Amber,2024-04-01,2040-01-31,True,26.04,4.38,,-83.2
+MOD_0107_1617-Q1,March 2025,Protector,Defence,Military,Red,2009-04-30,2026-06-30,False,138.66,87.57,1523.18,-36.8
+MOD_0137_2122-Q1,March 2025,European Common Radar System Mk 2,Defence,Military,Amber,2021-07-01,2032-08-01,False,207.85,208.57,2902.02,0.3
+MOD_0017_1112-Q1,March 2025,Crowsnest Programme,Defence,Military,Green,2013-03-26,2025-08-06,False,4.78,1.08,507.71,-77.4
+MOD_0136_2122-Q1,March 2025,Naval Support Integrated Global Network (NSIGN),Defence,Military,Amber,2022-09-01,2030-03-22,False,,,20264.02,
+MOD_0091_1415-Q3,March 2025,Armoured Cavalry 2025,Defence,Military,Amber,2014-01-22,2030-03-31,False,334.65,250.38,7505.71,-25.2
+MOD_0114_1718-Q1,March 2025,Defence Estate Optimisation,Defence,Military,Amber,2016-09-30,2041-03-31,False,213.53,193.56,6376.29,-9.4
+MOD_0007_2122-Q2,March 2025,Submersible Ship Nuclear AUKUS,Defence,Military,Amber,2014-04-01,,False,614.88,447.83,,-27.2
+MOD_0121_2021-Q4,March 2025,Collective Training Transformation Programme,Defence,Military,Amber,2018-10-12,2032-03-31,False,16.38,16.38,2106.6,0.0
+MOD_0105_1617-Q1,March 2025,Land Environment Tactical Communication and Information Systems,Defence,Military,Red,2013-10-16,2035-12-31,False,160.75,70.56,8208.31,-56.1
+MOD_0140_2122-Q1,March 2025,Spearcap 3,Defence,Military,Red,2020-09-30,2056-09-20,False,,,,
+MOD_0134_2122-Q1,March 2025,Teutates,Defence,Military,Not published,2013-04-01,2064-03-31,False,,,,
+MOD_0047_1112-Q1,March 2025,Spearfish Upgrade Programme,Defence,Military,Not published,2008-04-01,,False,,,,
+MOD_0119_1920-Q2,March 2025,Armed Forces Recruiting Programme,Defence,Military,Amber,2018-03-15,2028-04-30,False,,,,
+MOD_0080_1213-Q1,March 2025,Dreadnought,Defence,Military,Not published,2011-04-14,,False,,,,
+MOD_0120_2021-Q2,March 2025,E7 Wedgetail,Defence,Military,Red,2018-05-08,2027-12-31,False,183.33,86.95,1962.75,-52.6
+MOD_0143_2122-Q1,March 2025,Meteor,Defence,Military,Amber,2002-07-15,2048-12-31,False,,,,
+MOD_0112_1718-Q1,March 2025,Type 31,Defence,Military,Red,2016-04-01,2030-05-31,True,,,,
+MOD_0033_1112-Q1,March 2025,Marshall,Defence,Military,Amber,2006-04-03,2026-10-31,False,104.71,89.63,1828.06,-14.4
+MOD_0078_1213-Q1,March 2025,Core Production Capability,Defence,Military,Red,2012-04-23,2043-12-31,False,348.39,368.79,5930.6,5.9
+MOD_0056_2122-Q3,March 2025,"Land Intelligence, Surveillance, Target Acquisition and Reconnaissance (ISTAR)",Defence,Military,Red,2019-01-25,2027-12-31,False,86.35,38.28,1878.28,-55.7
+MOD_0135_2122-Q1,March 2025,Submarine Dismantling Project,Defence,Military,Amber,2013-03-29,2027-03-31,False,64.47,53.22,400.38,-17.4
+MOD_0055_1112-Q1,March 2025,Type 26 Global Combat Ship Programme,Defence,Military,Amber,2008-07-21,2035-05-01,True,,,,
+MOD_0144_2122-Q1,March 2025,Ground Based Air Defence (GBAD),Defence,Military,Amber,2018-07-02,2033-12-31,False,203.08,58.74,2967.59,-71.1
+MOD_0104_1617-Q1,March 2025,Armour MBT 2025,Defence,Military,Amber,2014-12-04,2031-05-22,False,165.95,178.13,1916.53,7.3
+MOD_0142_2122-Q1,March 2025,Martlet,Defence,Military,Green,2011-04-30,2025-12-19,False,,,,
+MOD_0116_1718-Q2,March 2025,Fleet Solid Support,Defence,Military,Amber,2016-03-14,2033-03-31,True,286.7,202.85,,-29.2
+MOD_0100_1516-Q1,March 2025,Skynet 6 (aka FBLOS),Defence,Military,Red,2011-01-01,2041-12-31,False,,,,
+MOD_0132_2122-Q1,March 2025,Mensa,Defence,Military,Amber,2011-08-31,,False,219.7,219.7,2929.6,0.0
+MOD_0109_1617-Q2,March 2025,New Style of Information Technology Deployed,Defence,Technology,Red,2015-04-01,2029-03-31,False,115.51,102.78,1399.03,-11.0
+MOD_0079_1213-Q1,March 2025,Lightning Programme,Defence,Military,Amber,2001-10-01,2026-03-31,False,,,,
+MOD_0111_1718-Q1,March 2025,Joint Crypt Key Programme,Defence,Military,Not published,,,False,,,,
+MOD_0125_2021-Q4,March 2025,New Medium Helicopter,Defence,Military,Amber,2021-04-30,2032-09-30,False,6.58,5.3,1222.09,-19.5
+MOJ_0113_2122-Q2,March 2025,10K Additional Prison Places Estate Expansion Houseblocks and Refurbishments,Justice,Infrastructure,Red,2019-08-15,2029-08-05,False,78.1,71.9,,-7.9
+MOJ_0111_2122-Q2,March 2025,10K Additional Prison Places Estate Expansion Category D,Justice,Infrastructure,Red,2020-01-24,2029-09-20,False,152.22,27.26,,-82.1
+MOJ_0060_2122-Q3,March 2025,PFI Prison Expiry and Transfer Tranche 2,Justice,Service change,Amber,2022-01-22,2026-10-31,False,41.3,67.71,3862.16,63.9
+MOJ_0053_2021-Q4,March 2025,Accelerated Houseblocks,Justice,Infrastructure,Amber,2020-09-28,2028-07-10,False,559.04,342.2,,-38.8
+MOJ_0058_2122-Q1,March 2025,Electronic Monitoring Expansion,Justice,Service change,Amber,2021-01-01,2025-11-30,False,131.4,138.5,857.61,5.4
+MOJ_0365_2425-Q1,March 2025,PFI Prison Expiry and Transfer Tranche 3,Justice,Service change,Amber,2022-12-15,2028-01-28,False,4.6,4.88,4614.55,6.1
+MOJ_0073_2122-Q4,March 2025,Drug Testing Services,Justice,Service change,Amber,2021-04-01,2025-10-08,False,1.1,1.0,58.6,-9.1
+MOJ_0220_2223-Q4,March 2025,Property Transformation Programme,Justice,Service change,Amber,2022-10-03,2028-09-30,False,16.22,11.42,6826.6,-29.6
+MOJ_0057_2122-Q1,March 2025,Rapid Deployment Cells Project,Justice,Infrastructure,Amber,2020-08-17,2028-02-28,False,322.43,87.77,,-72.8
+MOJ_0259_2324-Q1,March 2025,Secure Children's Homes Commissioning,Justice,Service change,Amber,2022-07-28,2026-03-31,False,1.51,1.43,246.01,-5.3
+MOJ_0050_2122-Q3,March 2025,Evolve: WAN/LAN (Networks),Justice,Technology,Amber,2021-09-27,2028-08-16,False,39.0,7.5,253.2,-80.8
+MOJ_0061_2122-Q3,March 2025,Decommission and Legacy Risk Migration (DLRM),Justice,Technology,Amber,2021-07-01,2028-03-31,False,40.22,38.84,273.35,-3.4
+MOJ_0050_2021-Q1,March 2025,10k Additional Prison Places - New Build,Justice,Infrastructure,Amber,2020-03-02,2032-05-31,False,840.85,182.8,,-78.3
+MOJ_0144_2223-Q2,March 2025,Small Secure Houseblocks,Justice,Infrastructure,Red,2021-11-15,2027-12-16,False,146.86,153.2,,4.3
+MOJ_0028_1314-Q2,March 2025,HMCTS Reform,Justice,Service change,Green,2016-12-01,2025-03-31,False,35.26,35.58,1228.61,0.9
+MOJ_0049_2122-Q3,March 2025,Evolve: Voice & Video,Justice,Technology,Amber,2021-09-27,2027-11-30,False,31.85,17.96,385.21,-43.6
+MOJ_0062_2122-Q3,March 2025,Evolve: End User Computer Service (EUCS),Justice,Technology,Green,2021-09-27,2026-03-27,False,38.83,47.85,193.31,23.2
+MOJ_0064_2122-Q3,March 2025,Prisoner Education Services,Justice,Service change,Amber,2021-04-01,2025-12-31,False,213.2,200.17,1870.8,-6.1
+ONS_0261_2324-Q1,March 2025,Future Population and Migration Statistics (FPMS) Programme,Office for National Statistics,Service change,Amber,2023-04-28,2025-06-30,False,54.12,54.12,82.61,0.0
+ONS_0003_2021-Q4,March 2025,Integrated Data Programme (IDP),Office for National Statistics,Service change,Red,2020-01-01,2026-03-31,False,55.3,54.7,284.6,-1.1
+HMRC_0143_2223-Q2,March 2025,VOA NextGen Rating Programme,Valuation Office Agency,Service change,Amber,2024-10-01,2030-04-01,False,25.67,20.2,328.5,-21.3
+HMRC_0291_2324-Q3,March 2025,VOA Business Systems Transformation (BST) Council Tax,Valuation Office Agency,Service change,Amber,2019-11-11,2025-06-30,False,36.5,39.92,236.34,9.4
+CO_0176_2223-Q3,March 2026,Falcon Programme,Cabinet Office,Service change,Amber,2022-05-01,2026-12-31,False,8.43,4.94,23.11,-41.4
+CO_0438_2425-Q3,March 2026,Manchester Digital Campus,Cabinet Office,Infrastructure,Amber,2025-04-07,2032-12-17,False,33.42,33.42,1029.78,0.0
+CO_0027_2021-Q4,March 2026,Future Service Programme,Cabinet Office,Technology,Not published,2020-10-01,2026-12-31,False,,,,
+CO_0120_2223-Q1,March 2026,Transforming Public Procurement,Cabinet Office,Service change,Green,2021-01-01,2026-03-31,False,6.09,8.04,32.47,32.0
+DBT_0293_2324-Q3,March 2026,Post Office - Transformation,Business and Trade,Technology,Amber,2025-04-01,2032-03-31,True,267.53,226.56,1553.73,-15.3
+DBT_0295_2526-Q2,March 2026,Drive 35,Business and Trade,Infrastructure,Green,,2030-04-30,False,281.49,266.92,1841.78,-5.2
+BEIS_0090_2122-Q4,March 2026,Automotive Transformation Fund (ATF),Business and Trade,Infrastructure,Green,,,False,94.92,16.44,702.72,-82.7
+DBT_0296_2526-Q2,March 2026,Strategic Sites Accelerator (SSA),Business and Trade,Infrastructure,Amber,,2030-03-30,True,,,,
+DCMS_0254_2324-Q1,March 2026,British Museum - Energy Centre Programme (ECP),"Culture, Media and Sport",Infrastructure,Green,2022-04-01,2029-12-31,False,20.15,20.15,181.97,0.0
+DCMS_0118_2223-Q1,March 2026,Youth Investment Fund,"Culture, Media and Sport",Infrastructure,Amber,2022-04-01,2028-03-31,True,47.84,45.11,360.15,-5.7
+DCMS_0018_2021-Q3,March 2026,Natural History Museum Unlocked,"Culture, Media and Sport",Infrastructure,Amber,2019-05-15,2031-09-30,True,50.02,49.95,213.15,-0.1
+DCMS_0321_2324-Q3,March 2026,Euro 2028,"Culture, Media and Sport",Service change,Amber,2023-10-11,2031-03-31,True,4.73,4.82,511.63,1.9
+DCMS_0013_1819-Q3,March 2026,4th National Lottery Licence,"Culture, Media and Sport",Service change,Amber,2018-11-16,2026-05-31,False,16.9,14.3,174.46,-15.4
+DEFRA_0015_2122-Q1,March 2026,Northern Ireland,"Environment, Food and Rural Affairs",Service change,Green,2021-01-01,2026-02-11,False,87.1,78.46,430.55,-9.9
+DEFRA_0587_2526-Q3,March 2026,EU Delivery Programme,"Environment, Food and Rural Affairs",Service change,Amber,,2028-09-28,True,28.09,19.89,832.04,-29.2
+DEFRA_0348_2324-Q4,March 2026,Livestock Information Transformation Programme,"Environment, Food and Rural Affairs",Service change,Red,,2029-03-31,True,65.2,63.77,525.5,-2.2
+DEFRA_0008_2021-Q1,March 2026,Farming and Countryside Programme,"Environment, Food and Rural Affairs",Service change,Red,2017-05-01,2028-12-31,False,2843.27,2576.43,25494.95,-9.4
+DEFRA_0007_2021-Q1,March 2026,National Biosecurity Centre (Weybridge),"Environment, Food and Rural Affairs",Infrastructure,Green,2021-04-01,2036-09-30,False,128.73,85.42,2485.6,-33.6
+NOID_FLOOD_AND_COASTAL_RISK_MANAGEM,March 2026,Flood and Coastal Risk Management (FCRM) Investment Programme 2026-2029,"Environment, Food and Rural Affairs",Infrastructure,Amber,2026-04-01,2029-03-31,False,,,3861.52,
+DEFRA_0014_2021-Q4,March 2026,NO2 Programme,"Environment, Food and Rural Affairs",Infrastructure,Amber,2016-01-01,2026-03-31,False,15.13,12.63,843.04,-16.5
+DEFRA_0236_2324-Q1,March 2026,Flood and Coastal Erosion Risk Management,"Environment, Food and Rural Affairs",Infrastructure,Green,2020-04-01,2026-03-31,False,1075.16,1055.79,4835.25,-1.8
+DEFRA_0040_2122-Q3,March 2026,"Collections, Packaging and Reforms Programme","Environment, Food and Rural Affairs",Service change,Amber,2018-04-02,2028-06-01,False,2372.51,2449.38,5204.73,3.2
+DEFRA_0190_2223-Q3,March 2026,Terrestrial Natural Capital Ecosystem Assessment,"Environment, Food and Rural Affairs",Service change,Amber,2021-04-01,2029-03-31,False,61.55,60.63,325.68,-1.5
+DEFRA_0013_2021-Q4,March 2026,Nature for Climate Fund,"Environment, Food and Rural Affairs",Infrastructure,Amber,2020-04-01,2025-03-31,True,255.2,255.2,1272.06,0.0
+DEFRA_0349_2324-Q4,March 2026,Cefas Infrastructure to Support Future Delivery at Sea,"Environment, Food and Rural Affairs",Service change,Amber,,2031-12-31,True,,,152.89,
+DESNZ_0375_2425-Q1,March 2026,Boiler Upgrade Scheme,Energy Security and Net Zero,Infrastructure,Amber,,2030-03-31,False,297.75,244.58,3054.03,-17.9
+BEIS_0014_2021-Q4,March 2026,Social Housing Decarbonisation Fund,Energy Security and Net Zero,Infrastructure,Amber,2020-09-09,2030-03-31,False,332.82,332.43,2256.29,-0.1
+BEIS_0008_2021-Q3,March 2026,Sellafield Product and Residue Store Retreatment Plant Project,Energy Security and Net Zero,Infrastructure,Amber,2012-03-01,2031-06-24,False,235.24,208.61,1432.89,-11.3
+DESNZ_0542_2526-Q2,March 2026,Warm Homes Agency,Energy Security and Net Zero,Service change,Red,2024-07-08,2027-12-31,False,7.8,6.49,276.69,-16.8
+DESNZ_0333_2324-Q4,March 2026,Review of Electricity Market Arrangements (REMA),Energy Security and Net Zero,Service change,Green,2024-02-05,2026-04-30,False,7.58,3.54,29.18,-53.3
+BEIS_0115_2223-Q1,March 2026,Green Heat Network Fund,Energy Security and Net Zero,Infrastructure,Green,2022-03-07,2030-03-29,False,205.8,202.64,730.01,-1.5
+DESNZ_0457_2425-Q3,March 2026,HyNet Cluster,Energy Security and Net Zero,Infrastructure,Not published,2020-04-01,,False,,,,
+DESNZ_0472_2425-Q4,March 2026,Great British Energy,Energy Security and Net Zero,Infrastructure,Amber,,2026-10-30,False,,,,
+BEIS_0233_2223-Q4,March 2026,GBE-N SMR Programme,Energy Security and Net Zero,Infrastructure,Not published,,,False,,,,
+DECC_0005_1112-Q1,March 2026,Geological Disposal Facility,Energy Security and Net Zero,Infrastructure,Red,2008-06-12,2050-03-31,True,90.86,71.13,,-21.7
+BEIS_0019_2122-Q1,March 2026,Sizewell C Project,Energy Security and Net Zero,Infrastructure,Not published,,,False,,,,
+DESNZ_0334_2324-Q3,March 2026,Hydrogen Allocation Round 1 (HAR1),Energy Security and Net Zero,Infrastructure,Amber,2022-07-20,2042-06-30,False,49.94,4.83,2461.71,-90.3
+DESNZ_0458_2425-Q3,March 2026,East Coast Cluster (ECC),Energy Security and Net Zero,Infrastructure,Not published,2020-04-01,,False,,,,
+BEIS_0013_2021-Q4,March 2026,Public Sector Decarbonisation Scheme,Energy Security and Net Zero,Infrastructure,Amber,2020-07-08,2028-03-31,False,405.44,436.74,3759.0,7.7
+BEIS_0241_2324-Q1,March 2026,BEPPS2,Energy Security and Net Zero,Infrastructure,Amber,2017-11-01,2035-06-30,False,61.33,60.44,727.6,-1.5
+DESNZ_0397_2425-Q2,March 2026,Hydrogen Allocation Round 2 (HAR2),Energy Security and Net Zero,Infrastructure,Red,2023-12-14,2041-12-31,False,,,9427.02,
+BEIS_0153_2223-Q2,March 2026,Spherical Tokamak for Energy Production,Energy Security and Net Zero,Infrastructure,Amber,2018-07-16,2045-04-01,False,102.48,103.13,,0.6
+DESNZ_0471_2425-Q4,March 2026,Warm Homes: Local Grant,Energy Security and Net Zero,Infrastructure,Amber,2024-09-05,2028-09-01,False,80.4,110.42,454.52,37.3
+BEIS_0009_2021-Q3,March 2026,SIXEP Continuity Plant,Energy Security and Net Zero,Infrastructure,Green,2013-05-25,2031-10-21,False,114.77,142.13,1097.5,23.8
+DECC_0010_1112-Q1,March 2026,Smart Metering Implementation Programme,Energy Security and Net Zero,Infrastructure,Amber,2009-12-02,2030-12-31,False,,,20176.55,
+DFE_0010_1819-Q1,March 2026,T-Levels,Education,Service change,Amber,2016-10-25,2028-09-01,False,196.89,175.31,2025.0,-11.0
+DFT_0498_2526-Q2,March 2026,Families First Partnership Programme,Education,Service change,Amber,2025-04-01,2029-03-31,False,564.03,543.13,2922.61,-3.7
+DFE_0018_2021-Q3,March 2026,School Rebuilding Programme,Education,Infrastructure,Amber,2020-11-01,,False,,,,
+DFE_0496_2526-Q1,March 2026,School-based nurseries,Education,Infrastructure,Amber,2024-08-01,2029-09-28,False,35.84,32.55,369.85,-9.2
+DFE_0272_2324-Q2,March 2026,Early Years Childcare Reform Programme,Education,Service change,Green,2023-03-16,2028-12-01,True,4021.7,4021.7,16207.65,0.0
+DFE_0495_2526-Q1,March 2026,Free Breakfast Clubs,Education,Service change,Not published,,,False,,,,
+DFE_0015_2021-Q3,March 2026,FE Capital Transformation,Education,Infrastructure,Amber,2020-04-01,2029-09-30,False,483.95,487.16,2057.2,0.7
+DFE_0109_2223-Q1,March 2026,Lifelong Learning Entitlement,Education,Service change,Amber,2020-09-30,2027-03-31,True,,,,
+NOID_CHILDREN_S_HOMES_CAPITAL_PROGR,March 2026,Children's Homes Capital Programme,Education,Infrastructure,Amber,2023-03-16,2031-03-31,True,44.66,44.66,610.13,0.0
+DFT_0040_2021-Q1,March 2026,HS2 Phase I,Transport,Infrastructure,Red,2009-01-14,,False,3489.25,3489.25,,0.0
+DFT_0048_2021-Q3,March 2026,2nd Generation UK Search and Rescue Aviation,Transport,Service change,Green,2019-12-16,2027-01-01,False,196.42,186.51,2046.47,-5.0
+DFT_0046_2021-Q2,March 2026,East West Rail Connection State 1,Transport,Infrastructure,Not published,2011-11-30,,False,13.78,16.53,,20.0
+DFT_0139_2223-Q1,March 2026,Redevelopment Euston Conventional Station (RECS),Transport,Infrastructure,Not published,,,False,13.34,13.34,,0.0
+DFT_0038_1920-Q4,March 2026,East Coast Digital Programme,Transport,Infrastructure,Red,2017-05-01,2030-10-14,False,231.12,194.42,3030.39,-15.9
+DFT_0033_1819-Q1,March 2026,East Coast Mainline Programme,Transport,Infrastructure,Red,2014-04-01,2027-05-03,False,,21.68,1276.49,
+DFT_0022_1415-Q4,March 2026,Lower Thames Crossing,Transport,Infrastructure,Amber,2014-05-30,2035-07-31,False,338.05,338.05,9899.54,0.0
+DFT_0141_2223-Q1,March 2026,Northern Powerhouse Rail,Transport,Infrastructure,Amber,2016-02-01,2051-12-31,False,200.84,60.67,45000.0,-69.8
+DFT_0031_1819-Q1,March 2026,A428 Black Cat to Caxton Gibbet,Transport,Infrastructure,Green,2015-04-01,,False,242.0,232.37,,-4.0
+DFT_0413_2425-Q2,March 2026,Rail Reform: Stand-Up of GBR,Transport,Service change,Red,2024-07-01,,False,,,,
+DFT_0439_2425-Q3,March 2026,Public Ownership Transition Programme,Transport,Service change,Amber,2024-12-04,2027-12-31,False,9.77,10.73,36.6,9.8
+DFT_0047_2021-Q3,March 2026,A66 Northern Trans-Pennine,Transport,Infrastructure,Amber,2017-07-05,2026-11-01,False,81.34,81.34,,0.0
+DFT_0052_2122-Q1,March 2026,East West Rail Connection State 2 and 3,Transport,Infrastructure,Amber,2014-08-01,2037-12-31,False,177.26,185.92,,4.9
+DFT_0044_2021-Q2,March 2026,A417 Air Balloon,Transport,Infrastructure,Green,2015-04-01,2027-08-31,False,137.54,128.19,542.63,-6.8
+DFT_0043_2021-Q2,March 2026,Midlands Rail Hub,Transport,Infrastructure,Amber,2017-04-01,2040-12-31,False,6.7,6.7,948.37,0.0
+DFT_0037_1920-Q3,March 2026,Transpennine Route Upgrade,Transport,Infrastructure,Amber,2017-07-01,2041-10-17,False,1007.93,1006.12,10658.6,-0.2
+DOH_0017_1112-Q1,March 2026,UK Health Security Campus,Health and Social Care,Infrastructure,Not published,,,False,,,,
+DHSC_0071_2122-Q1,March 2026,Frontline Digitisation,Health and Social Care,Technology,Amber,2021-04-01,2026-03-31,False,567.61,552.77,2080.52,-2.6
+DHSC_0069_2021-Q4,March 2026,NHS Digital Transformation of Screening,Health and Social Care,Service change,Amber,2022-04-01,2033-03-30,False,33.8,37.68,94.5,11.5
+DHSC_0041_2122-Q3,March 2026,Future NHS Workforce Solution Transformation Programme,Health and Social Care,Technology,Amber,2020-01-02,2031-02-28,False,,,,
+DHSC_0243_2324-Q1,March 2026,Moderna Strategic Partnership Programme,Health and Social Care,Service change,Not published,2022-12-20,,False,,,,
+DHSC_0066_2021-Q2,March 2026,New Hospital Programme,Health and Social Care,Infrastructure,Amber,2021-01-01,2046-04-05,False,931.81,708.06,47523.91,-24.0
+DHSC_0067_2021-Q3,March 2026,Integrated Single Financial Environment,Health and Social Care,Technology,Green,2018-08-01,2026-03-31,False,25.05,24.81,187.99,-1.0
+DHSC_0252_2324-Q1,March 2026,Federated Data Platform,Health and Social Care,Service change,Green,2022-04-01,2032-03-31,False,126.0,126.89,1084.31,0.7
+BEIS_0005_1920-Q4,March 2026,Met Office Supercomputer Programme,"Science, Innovation and Technology",Technology,Amber,2018-01-01,2032-07-11,False,91.18,80.53,1204.33,-11.7
+CO_0033_2122-Q1,March 2026,GOV.UK One Login,"Science, Innovation and Technology",Service change,Amber,2021-01-04,2028-03-31,False,120.24,127.09,708.86,5.7
+DCMS_0019_2021-Q4,March 2026,Project Gigabit,"Science, Innovation and Technology",Infrastructure,Amber,2021-04-01,2032-12-31,False,686.07,486.34,5214.96,-29.1
+DCMS_0020_2122-Q1,March 2026,Shared Rural Network,"Science, Innovation and Technology",Infrastructure,Green,2020-03-11,2041-02-11,False,94.44,71.19,328.19,-24.6
+BEIS_0079_2122-Q4,March 2026,Matrix Cluster Transformation Programme,"Science, Innovation and Technology",Service change,Red,2022-04-01,2027-11-27,False,122.55,115.95,889.81,-5.4
+DWP_0028_1819-Q3,March 2026,Health Transformation Programme,Work and Pensions,Service change,Amber,2018-03-28,2029-09-28,False,73.11,65.08,735.46,-11.0
+DWP_0013_2122-Q2,March 2026,Workplace Transformation,Work and Pensions,Service change,Amber,2020-07-01,2031-03-31,False,532.06,520.95,3367.17,-2.1
+DWP_0217_2223-Q4,March 2026,Service Modernisation Programme,Work and Pensions,Service change,Amber,2022-04-01,2033-03-31,False,80.91,70.23,1150.0,-13.2
+DWP_0029_2021-Q4,March 2026,Pensions Dashboard Programme,Work and Pensions,Technology,Amber,2019-04-01,2027-03-31,False,34.29,30.45,,-11.2
+DWP_0304_2324-Q3,March 2026,Connect to Work,Work and Pensions,Service change,Green,,2026-03-31,False,87.8,89.09,1094.99,1.5
+DFE_0017_2021-Q3,March 2026,Skills Bootcamps,Work and Pensions,Service change,Amber,2020-04-01,2026-05-29,True,123.11,199.54,790.39,62.1
+DWP_0042_2122-Q3,March 2026,Synergy Programme,Work and Pensions,Service change,Amber,2021-04-01,2029-01-31,False,152.95,144.99,1990.99,-5.2
+FCO_0216_2223-Q4,March 2026,"Tokyo New Build, Remodelling and Refurbishment",Foreign Office,Infrastructure,Amber,2022-06-01,2031-12-01,True,3.13,1.58,111.25,-49.5
+BIS_0015_1516-Q1,March 2026,Local Land Charges (LLC) Programme,Land Registry,Service change,Amber,2014-03-01,2028-12-29,False,35.9,33.6,346.22,-6.4
+HMRC_0292_2324-Q3,March 2026,Enterprise Tax Management Platform (ETMP),HMRC,Service change,Amber,2022-07-29,2030-05-31,False,22.47,19.64,480.87,-12.6
+HMRC_0543_2526-Q2,March 2026,Enterprise Customer Relationship Management (eCRM),HMRC,Service change,Amber,2025-04-01,2030-03-29,False,12.44,7.98,256.75,-35.9
+HMRC_0031_2122-Q3,March 2026,Unity Programme,HMRC,Service change,Red,2021-02-01,2028-04-30,False,66.79,66.98,245.97,0.3
+HMRC_0164_2223-Q3,March 2026,HMRC Northern Ireland Delivery Programme,HMRC,Technology,Amber,2022-04-01,2027-03-31,False,123.11,123.11,712.9,0.0
+HMRC_0017_1617-Q2,March 2026,Making Tax Digital,HMRC,Technology,Amber,2016-04-01,2029-03-31,False,138.06,137.59,1484.62,-0.3
+HMRC_0015_1617-Q1,March 2026,Building Our Future Locations Programme,HMRC,Service change,Green,2016-01-05,2031-04-05,False,201.79,212.5,2831.53,5.3
+HMRC_0544_2526-Q2,March 2026,Contact Centre as a Service (CCaaS),HMRC,Service change,Amber,2025-04-01,2027-10-29,False,6.33,5.64,571.86,-10.9
+HMT_0004_2021-Q2,March 2026,NS&I Transformation,Treasury,Service change,Red,2019-06-03,,False,,,,
+HO_0332_2324-Q4,March 2026,National Strategic Automatic Number Plate Recognition Platform (NSAP),Home Office,Service change,Amber,2023-03-01,2030-03-30,False,39.03,36.73,391.77,-5.9
+HO_0150_2223-Q2,March 2026,Maritime Capabilities Replacement Programme,Home Office,Service change,Not published,,,False,,,,
+HO_0373_2425-Q1,March 2026,Civil Registration Service Transformation (CReST),Home Office,Service change,Amber,,2030-08-15,False,51.88,39.24,326.85,-24.4
+HO_0183_2223-Q3,March 2026,Asylum Transformation Programme,Home Office,Service change,Amber,2022-09-01,2027-03-31,True,80.01,67.13,429.95,-16.1
+HO_0045_2122-Q1,March 2026,Fraud and Cyber Crime Reporting and Analysis Service,Home Office,Service change,Green,2020-09-01,2026-06-18,True,28.77,28.77,169.06,0.0
+HO_0047_2122-Q1,March 2026,Radiological and Nuclear Change Programme (RNCP),Home Office,Service change,Not published,,,False,,,,
+HO_0286_2324-Q2,March 2026,Asylum Support Accommodation Programme,Home Office,Service change,Red,,2029-12-21,False,,,,
+HO_0330_2324-Q4,March 2026,Immigration Removal Centre (IRC) Expansion Programme,Home Office,Infrastructure,Amber,,2031-03-14,False,,,,
+HO_0036_1617-Q2,March 2026,Law Enforcement Data Service,Home Office,Technology,Amber,2014-04-01,2026-12-31,False,218.33,141.52,1086.68,-35.2
+HO_0331_2324-Q4,March 2026,Police National Database (PND),Home Office,Technology,Amber,2024-01-18,2027-10-27,True,53.69,13.84,282.64,-74.2
+HO_0016_1213-Q1,March 2026,Emergency Services Mobile Communications,Home Office,Technology,Amber,2011-06-01,2030-11-30,True,1022.78,512.06,18139.58,-49.9
+HO_0042_2021-Q3,March 2026,Cerberus,Home Office,Service change,Amber,2019-12-31,2030-03-31,False,37.48,38.75,285.1,3.4
+HO_0228_2223-Q4,March 2026,Anti-Money Laundering and Asset Recovery (AMLAR),Home Office,Service change,Amber,2023-04-01,2027-09-30,True,39.23,35.74,368.47,-8.9
+HO_0039_1920-Q4,March 2026,Future Border and Immigration System Programme (FBIS),Home Office,Service change,Amber,2018-04-01,2027-03-31,False,1068.87,1262.26,5140.89,18.1
+HO_0033_1415-Q3,March 2026,Home Office Biometrics (HOB) Programme,Home Office,Technology,Amber,2014-04-01,2026-12-31,False,110.04,107.03,1809.85,-2.7
+HO_0149_2223-Q2,March 2026,Asylum Accommodation Programme (AAP),Home Office,Service change,Red,2022-01-28,2027-03-31,True,,,,
+DLUHC_0135_2223-Q1,March 2026,Levelling Up Home Building Fund,Housing and Communities,Infrastructure,Green,2020-11-25,2032-03-31,False,575.41,474.75,1990.98,-17.5
+MHCLG_0001_1920-Q3,March 2026,Grenfell Site and Programme,Housing and Communities,Infrastructure,Amber,2019-07-15,2031-04-30,True,,,,
+MHCLG_0004_2021-Q4,March 2026,Housing Infrastructure Fund,Housing and Communities,Infrastructure,Amber,2016-12-30,2028-03-31,False,516.47,470.17,4250.15,-9.0
+DLUHC_0364_2324-Q4,March 2026,"Brownfield, Infrastructure & Land (BIL)",Housing and Communities,Infrastructure,Green,2023-07-01,2031-03-31,False,400.33,400.33,1506.89,0.0
+DLUHC_0181_2223-Q3,March 2026,Digital Planning Programme,Housing and Communities,Service change,Amber,2020-09-01,2030-03-29,True,23.73,23.73,218.54,0.0
+DLUHC_0250_2324-Q1,March 2026,Remediation Portfolio,Housing and Communities,Infrastructure,Red,2023-06-26,2036-03-31,False,887.64,840.58,9726.6,-5.3
+MHCLG_0008_2122-Q1,March 2026,Freeports,Housing and Communities,Infrastructure,Amber,2019-02-08,2030-04-05,False,69.77,69.77,378.33,0.0
+MHCLG_0005_2021-Q4,March 2026,UK Holocaust Memorial and Learning Centre,Housing and Communities,Infrastructure,Red,2015-01-27,,False,5.13,2.3,141.87,-55.2
+DLUHC_0138_2223-Q1,March 2026,Affordable Homes Programme (AHP),Housing and Communities,Infrastructure,Amber,2021-01-03,2030-03-31,False,3168.01,3168.01,12230.5,0.0
+MOD_0139_2122-Q1,March 2026,Future Cruise Anti Ship Weapon (FCASW),Defence,Military,Amber,2017-07-01,2070-03-01,False,,,,
+MOD_0110_1718-Q1,March 2026,MODNET Evolve,Defence,Technology,Green,2016-02-29,2026-07-31,False,30.39,42.05,309.19,38.4
+MOD_0107_1617-Q1,March 2026,Protector,Defence,Military,Red,2009-04-30,2030-06-30,False,134.39,89.51,1732.77,-33.4
+MOD_0320_2324-Q3,March 2026,Multi Role Strike Ship,Defence,Military,Red,2024-04-01,2040-01-31,False,11.2,,,
+MOD_0479_2425-Q4,March 2026,Future Air Dominance System,Defence,Military,Red,2022-01-03,2045-08-03,False,28.77,19.93,,-30.7
+MOD_0121_2021-Q4,March 2026,Collective Training Transformation Programme,Defence,Military,Amber,2018-08-12,2040-06-10,False,11.6,8.9,2083.25,-23.3
+MOD_0055_1112-Q1,March 2026,Type 26 Global Combat Ship Programme,Defence,Military,Amber,2008-07-21,2037-01-31,False,,,,
+MOD_0118_1718-Q3,March 2026,Clyde Infrastructure,Defence,Military,Amber,2015-09-07,2032-04-01,False,255.06,236.11,3324.98,-7.4
+MOD_0076_1213-Q1,March 2026,Astute Boats 1-7,Defence,Military,Amber,1997-03-17,,False,,,14428.06,
+MOD_0100_1516-Q1,March 2026,Skynet 6 (aka FBLOS),Defence,Technology,Red,2011-01-01,2041-12-31,False,,,,
+MOD_0080_1213-Q1,March 2026,Dreadnought,Defence,Military,Not published,2011-04-14,,False,,,,
+MOD_0141_2122-Q1,March 2026,Brimstone 3,Defence,Military,Amber,2017-03-23,2031-01-31,False,,,,
+MOD_0134_2122-Q1,March 2026,Teutates,Defence,Military,Not published,2013-04-01,2030-07-01,False,,,,
+MOD_0011_2122-Q2,March 2026,Submarine Waterfront Infrastructure Future,Defence,Infrastructure,Red,2016-12-31,2031-05-21,False,467.37,384.65,2230.52,-17.7
+MOD_0047_1112-Q1,March 2026,Spearfish Upgrade Programme,Defence,Military,Not published,2008-04-01,,False,,,,
+MOD_0132_2122-Q1,March 2026,Mensa,Defence,Military,Amber,2011-08-31,,False,197.11,202.25,3555.91,2.6
+MOD_0119_1920-Q2,March 2026,Armed Forces Recruiting Programme,Defence,Military,Amber,2018-03-15,2028-04-30,False,50.89,42.62,201.02,-16.3
+MOD_0104_1617-Q1,March 2026,Armour MBT 2025,Defence,Military,Red,2014-12-04,2032-10-11,False,204.59,136.48,1979.22,-33.3
+MOD_0126_2021-Q4,March 2026,Next Generation (Fixed) Communication Network,Defence,Technology,Red,2021-04-28,2030-03-25,False,,,,
+MOD_0247_2324-Q1,March 2026,Future Materials Campus,Defence,Military,Not published,2023-08-16,,False,459.43,501.64,,9.2
+MOD_0105_1617-Q1,March 2026,Land Environment Tactical Communication and Information Systems,Defence,Military,Amber,2013-10-16,2035-12-31,False,255.1,134.71,7734.29,-47.2
+MOD_0114_1718-Q1,March 2026,Defence Estate Optimisation,Defence,Military,Amber,2016-09-30,2041-03-31,False,480.66,251.98,5949.19,-47.6
+MOD_0033_1112-Q1,March 2026,Marshall,Defence,Military,Red,2006-04-03,2026-10-31,False,124.74,80.5,1997.56,-35.5
+MOD_0140_2122-Q1,March 2026,Spearcap 3,Defence,Military,Red,2020-09-30,2047-12-31,False,,,,
+MOD_0007_2122-Q2,March 2026,Submersible Ship Nuclear AUKUS,Defence,Military,Amber,2014-04-01,2043-04-30,False,,,,
+MOD_0078_1213-Q1,March 2026,Core Production Capability,Defence,Military,Amber,2012-04-23,2043-12-31,False,403.39,372.04,7784.34,-7.8
+MOD_0109_1617-Q2,March 2026,New Style of Information Technology Deployed,Defence,Technology,Red,2015-04-01,2029-03-31,False,114.02,111.26,1598.79,-2.4
+MOD_0527_2526-Q1,March 2026,Mobile Fires Platform,Defence,Military,Amber,,,False,,,,
+MOD_0116_1718-Q2,March 2026,Fleet Solid Support,Defence,Military,Amber,2016-03-14,2033-07-28,False,285.51,334.12,,17.0
+MOD_0091_1415-Q3,March 2026,Armoured Cavalry 2025,Defence,Military,Red,2014-12-04,2030-03-31,False,365.34,278.1,8935.68,-23.9
+MOD_0137_2122-Q1,March 2026,European Common Radar System Mk 2,Defence,Military,Amber,2019-02-01,2034-12-31,False,263.95,303.89,2899.01,15.1
+MOD_0120_2021-Q2,March 2026,E7 Wedgetail,Defence,Military,Red,2018-05-08,2030-07-01,False,133.12,62.76,2128.05,-52.9
+MOD_0056_2122-Q3,March 2026,"Land Intelligence, Surveillance, Target Acquisition and Reconnaissance (ISTAR)",Defence,Military,Amber,2019-01-25,2033-05-02,False,79.13,51.8,1498.14,-34.5
+MOD_0009_2122-Q2,March 2026,Chinook Capability Sustainment Programme (CSP),Defence,Military,Amber,2017-03-31,2030-10-31,False,300.45,239.62,1959.31,-20.2
+MOD_0079_1213-Q1,March 2026,Lightning Programme,Defence,Military,Green,2001-10-01,2026-03-31,False,,,,
+MOD_0124_2021-Q4,March 2026,Mine Hunting Capability,Defence,Military,Red,2014-10-01,2034-03-31,False,,,,
+MOD_0122_2021-Q4,March 2026,Future Combat Air System,Defence,Military,Red,2019-04-26,,False,1466.97,1398.74,,-4.7
+MOD_0112_1718-Q1,March 2026,Type 31,Defence,Military,Red,2016-04-01,2033-07-31,False,,,,
+MOD_0144_2122-Q1,March 2026,Ground Based Air Defence (GBAD),Defence,Military,Amber,2018-07-02,2033-12-31,False,239.41,134.66,1454.95,-43.8
+MOD_0111_1718-Q1,March 2026,Joint Crypt Key Programme,Defence,Technology,Not published,,,False,,,,
+MOD_0136_2122-Q1,March 2026,Naval Support Integrated Global Network (NSIGN),Defence,Military,Amber,2021-12-01,2029-12-29,False,,,14352.16,
+MOD_0125_2021-Q4,March 2026,New Medium Helicopter,Defence,Military,Amber,2021-04-30,2037-05-31,False,6.76,5.84,1404.92,-13.6
+MOD_0135_2122-Q1,March 2026,Submarine Dismantling Project,Defence,Military,Red,2013-03-29,2028-10-31,False,68.04,57.11,541.73,-16.1
+MOD_0115_1718-Q2,March 2026,Mechanised Infantry Programme,Defence,Military,Amber,2017-10-27,2033-09-09,False,529.7,242.23,5033.66,-54.3
+MOJ_0144_2223-Q2,March 2026,Small Secure Houseblocks,Justice,Infrastructure,Amber,2021-11-15,2028-10-27,False,489.45,341.51,,-30.2
+MOJ_0113_2122-Q2,March 2026,10K Additional Prison Places Estate Expansion Houseblocks and Refurbishments,Justice,Infrastructure,Red,2019-08-15,2031-02-05,False,58.47,25.2,,-56.9
+MOJ_0058_2122-Q1,March 2026,Electronic Monitoring Expansion,Justice,Service change,Amber,2021-01-01,2026-06-15,False,145.46,154.68,1161.1,6.3
+MOJ_0050_2122-Q3,March 2026,Evolve: WAN/LAN (Networks),Justice,Technology,Green,2021-09-27,2028-12-15,False,31.48,6.67,253.89,-78.8
+MOJ_0537_2526-Q1,March 2026,Community Support Programme,Justice,Service change,Amber,2023-03-01,2029-03-09,False,2.05,2.05,1024.83,0.0
+MOJ_0061_2122-Q3,March 2026,Decommission and Legacy Risk Migration (DLRM),Justice,Technology,Amber,2021-07-01,2028-09-30,False,45.51,36.81,273.28,-19.1
+MOJ_0062_2122-Q3,March 2026,Evolve: End User Computer Service (EUCS),Justice,Technology,Green,2021-09-27,2026-10-15,False,61.62,38.28,190.18,-37.9
+MOJ_0064_2122-Q3,March 2026,Prisoner Education Services,Justice,Service change,Amber,2021-04-01,2027-01-31,False,190.73,183.39,1755.13,-3.8
+MOJ_0057_2122-Q1,March 2026,Rapid Deployment Cells Project,Justice,Infrastructure,Amber,2021-07-27,2028-07-31,False,147.57,105.0,,-28.8
+MOJ_0220_2223-Q4,March 2026,Property Transformation Programme,Justice,Service change,Amber,2022-10-03,2028-09-30,False,,,,
+MOJ_0049_2122-Q3,March 2026,Evolve: Voice & Video,Justice,Technology,Green,2021-09-27,2028-07-14,False,24.06,13.15,184.56,-45.3
+MOJ_0050_2021-Q1,March 2026,10k Additional Prison Places - New Build,Justice,Infrastructure,Amber,2020-03-02,2032-05-31,False,388.91,398.17,,2.4
+MOJ_0060_2122-Q3,March 2026,PFI Prison Expiry and Transfer Tranche 2,Justice,Service change,Green,2022-01-22,2026-07-31,False,86.12,88.7,2730.04,3.0
+MOJ_0259_2324-Q1,March 2026,Secure Children's Homes Commissioning,Justice,Service change,Green,2022-07-28,2026-04-30,False,10.56,11.07,270.91,4.8
+MOJ_0111_2122-Q2,March 2026,10K Additional Prison Places Estate Expansion Category D,Justice,Infrastructure,Red,2020-01-24,2031-03-20,False,11.85,19.67,,66.0
+MOJ_0539_2526-Q2,March 2026,Residential Property Tribunal,Justice,Service change,Amber,2024-06-11,2028-03-31,False,27.08,5.73,149.6,-78.8
+MOJ_0053_2021-Q4,March 2026,Accelerated Houseblocks,Justice,Infrastructure,Amber,2020-09-28,2030-11-01,False,608.61,510.79,,-16.1
+MOJ_0365_2425-Q1,March 2026,PFI Prison Expiry and Transfer Tranche 3,Justice,Service change,Amber,2022-12-15,2029-07-31,False,48.81,8.71,3335.69,-82.2
+HO_0526_2526-Q1,March 2026,Concordis,National Crime Agency,Service change,Amber,,,False,53.58,53.58,189.75,0.0
+HMRC_0143_2223-Q2,March 2026,VOA NextGen Rating Programme,Valuation Office Agency,Service change,Amber,2024-10-01,2030-04-01,False,49.69,46.94,300.38,-5.5

@@ -1,0 +1,22 @@
+// Create each one with New measure in Power BI. The table names match the CSV files in data/clean.
+
+Projects now = CALCULATE ( COUNTROWS ( projects ), projects[year] = "March 2026" )
+
+Projects last year = CALCULATE ( COUNTROWS ( projects ), projects[year] = "March 2025" )
+
+Red now = CALCULATE ( [Projects now], projects[rating] = "Red" )
+
+Red last year = CALCULATE ( [Projects last year], projects[rating] = "Red" )
+
+Red share now = DIVIDE ( [Red now], [Projects now] )
+
+Red share last year = DIVIDE ( [Red last year], [Projects last year] )
+
+Got better = CALCULATE ( COUNTROWS ( changes ), changes[change] = "Better" )
+
+Got worse = CALCULATE ( COUNTROWS ( changes ), changes[change] = "Worse" )
+
+End date moved later = CALCULATE ( COUNTROWS ( changes ), changes[end_date_moved_days] > 31 )
+
+Usual delay in months =
+CALCULATE ( MEDIAN ( changes[end_date_moved_days] ), changes[end_date_moved_days] > 31 ) / 30.44
