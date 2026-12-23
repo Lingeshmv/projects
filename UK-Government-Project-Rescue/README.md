@@ -53,6 +53,7 @@ This is what I'd recommend from the published information. I haven't worked on t
 | File | What it is |
 |---|---|
 | `real-project-rescue.xlsx` | Summary, rescue plan, all 34 red projects, date errors and source notes |
+| `project.json` | The same data for anyone who wants to use it in code |
 | `project-page.html` | The full project page. Download it and open it in your browser |
 | `pictures` | The charts and tables shown above |
 

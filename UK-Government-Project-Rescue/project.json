@@ -1,0 +1,440 @@
+{
+  "title": "Which UK government projects need rescuing?",
+  "type": "Real data project",
+  "added": "2026-12-22",
+  "page": "https://lingeshmv.github.io/projects/real-project-rescue.html",
+  "source": {
+    "name": "NISTA Major Projects Annual Report 2025-26",
+    "link": "https://www.gov.uk/government/publications/nista-major-projects-annual-report-2025-26",
+    "ratings_from": "March 2026",
+    "licence": "Open Government Licence v3.0"
+  },
+  "ratings": {
+    "Red": 34,
+    "Amber": 109,
+    "Green": 29,
+    "Not published": 17
+  },
+  "forecast_to_spend_at_least_10_percent_less": [
+    {
+      "rating": "Red",
+      "projects": 13,
+      "out_of": 22
+    },
+    {
+      "rating": "Amber",
+      "projects": 40,
+      "out_of": 91
+    },
+    {
+      "rating": "Green",
+      "projects": 8,
+      "out_of": 28
+    }
+  ],
+  "reasons": {
+    "The plan is being redone": 16,
+    "Waiting for a decision": 13,
+    "Money isn't settled": 11,
+    "Testing or technical problems": 8,
+    "Supplier problems": 7,
+    "Not enough people": 7,
+    "No clear reason published": 2
+  },
+  "rescue_plan": [
+    {
+      "when": "Week 1: get the facts",
+      "Marshall": "List the five late sites. Write down what blocks each one and who owns it.",
+      "Matrix": "List every test that hasn't started and the skills it needs.",
+      "Extra prison places": "List all the work the supplier was doing and how far it got."
+    },
+    {
+      "when": "Week 2: fix the plan",
+      "Marshall": "Set a date for each site with the team that does the work.",
+      "Matrix": "Get named testers and free days from each department.",
+      "Extra prison places": "Sort the work into three groups: move to someone else, wait or stop."
+    },
+    {
+      "when": "Week 3: get the decision",
+      "Marshall": "Take one new end date to the approval committee, with the cost of waiting.",
+      "Matrix": "Start with the department that's ready first. Agree what must pass before launch.",
+      "Extra prison places": "Take the supplier options to the decision maker, with a cost and a date for each."
+    },
+    {
+      "when": "Week 4: report it",
+      "Marshall": "Report how many of the five sites are left, every week.",
+      "Matrix": "Set the launch date from the test results.",
+      "Extra prison places": "Publish the new dates and check them every week with the new supplier."
+    }
+  ],
+  "date_errors": [
+    {
+      "project": "Protector",
+      "end_date_in_table": "30 June 2030",
+      "end_date_in_note": "30 June 2026"
+    },
+    {
+      "project": "Type 31 frigates",
+      "end_date_in_table": "31 July 2033",
+      "end_date_in_note": "31 May 2030"
+    },
+    {
+      "project": "E7 Wedgetail",
+      "end_date_in_table": "1 July 2030",
+      "end_date_in_note": "31 December 2027"
+    },
+    {
+      "project": "Armour MBT 2025",
+      "end_date_in_table": "11 October 2032",
+      "end_date_in_note": "22 May 2031"
+    },
+    {
+      "project": "New Style of IT Deployed",
+      "end_date_in_table": "31 March 2029",
+      "end_date_in_note": "30 April 2030"
+    },
+    {
+      "project": "Next Generation Communication Network",
+      "end_date_in_table": "25 March 2030",
+      "end_date_in_note": "30 August 2030"
+    }
+  ],
+  "red_projects": [
+    {
+      "project": "Livestock Information Transformation",
+      "department": "Defra",
+      "end_date": "Mar 2029 to Mar 2030",
+      "lifetime_cost_million_pounds": 525.5,
+      "reasons": [
+        "The plan is being redone"
+      ]
+    },
+    {
+      "project": "Farming and Countryside Programme",
+      "department": "Defra",
+      "end_date": "Dec 2028",
+      "lifetime_cost_million_pounds": 25494.95,
+      "reasons": [
+        "The plan is being redone"
+      ]
+    },
+    {
+      "project": "Warm Homes Agency",
+      "department": "Energy",
+      "end_date": "Dec 2027",
+      "lifetime_cost_million_pounds": 276.69,
+      "reasons": [
+        "The plan is being redone"
+      ]
+    },
+    {
+      "project": "Geological Disposal Facility",
+      "department": "Energy",
+      "end_date": "Jan 2050 to Mar 2060",
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "Money isn't settled"
+      ]
+    },
+    {
+      "project": "Hydrogen Allocation Round 2",
+      "department": "Energy",
+      "end_date": "Dec 2041",
+      "lifetime_cost_million_pounds": 9427.02,
+      "reasons": [
+        "Waiting for a decision"
+      ]
+    },
+    {
+      "project": "HS2 Phase 1",
+      "department": "Transport",
+      "end_date": null,
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "The plan is being redone"
+      ]
+    },
+    {
+      "project": "East Coast Digital Programme",
+      "department": "Transport",
+      "end_date": "Oct 2030",
+      "lifetime_cost_million_pounds": 3030.39,
+      "reasons": [
+        "The plan is being redone"
+      ]
+    },
+    {
+      "project": "East Coast Mainline Programme",
+      "department": "Transport",
+      "end_date": "May 2027",
+      "lifetime_cost_million_pounds": 1276.49,
+      "reasons": [
+        "The plan is being redone"
+      ]
+    },
+    {
+      "project": "Rail Reform: Great British Railways",
+      "department": "Transport",
+      "end_date": null,
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "Waiting for a decision"
+      ]
+    },
+    {
+      "project": "Matrix Cluster Transformation",
+      "department": "Science and Technology",
+      "end_date": "Nov 2027",
+      "lifetime_cost_million_pounds": 889.81,
+      "reasons": [
+        "The plan is being redone",
+        "Testing or technical problems",
+        "Not enough people"
+      ]
+    },
+    {
+      "project": "Unity Programme",
+      "department": "HMRC",
+      "end_date": "Apr 2028",
+      "lifetime_cost_million_pounds": 245.97,
+      "reasons": [
+        "The plan is being redone",
+        "Not enough people"
+      ]
+    },
+    {
+      "project": "NS&I Transformation",
+      "department": "Treasury",
+      "end_date": null,
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "The plan is being redone",
+        "Money isn't settled",
+        "Waiting for a decision"
+      ]
+    },
+    {
+      "project": "Asylum Support Accommodation",
+      "department": "Home Office",
+      "end_date": "Dec 2029",
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "The plan is being redone"
+      ]
+    },
+    {
+      "project": "Asylum Accommodation Programme",
+      "department": "Home Office",
+      "end_date": "Mar 2027",
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "No clear reason published"
+      ]
+    },
+    {
+      "project": "Remediation Portfolio (unsafe cladding)",
+      "department": "Housing",
+      "end_date": "Mar 2036",
+      "lifetime_cost_million_pounds": 9726.6,
+      "reasons": [
+        "Money isn't settled"
+      ]
+    },
+    {
+      "project": "UK Holocaust Memorial",
+      "department": "Housing",
+      "end_date": null,
+      "lifetime_cost_million_pounds": 141.87,
+      "reasons": [
+        "Waiting for a decision"
+      ]
+    },
+    {
+      "project": "Protector",
+      "department": "Defence",
+      "end_date": "Jun 2030",
+      "lifetime_cost_million_pounds": 1732.77,
+      "reasons": [
+        "The plan is being redone",
+        "Waiting for a decision",
+        "Testing or technical problems",
+        "Not enough people"
+      ]
+    },
+    {
+      "project": "Multi Role Strike Ship",
+      "department": "Defence",
+      "end_date": "Jan 2040",
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "The plan is being redone",
+        "Money isn't settled",
+        "Waiting for a decision"
+      ]
+    },
+    {
+      "project": "Future Air Dominance System",
+      "department": "Defence",
+      "end_date": "Aug 2045",
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "Money isn't settled",
+        "Waiting for a decision"
+      ]
+    },
+    {
+      "project": "Skynet 6",
+      "department": "Defence",
+      "end_date": "Dec 2041",
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "Money isn't settled",
+        "Waiting for a decision",
+        "Supplier problems",
+        "Not enough people"
+      ]
+    },
+    {
+      "project": "Submarine Waterfront Infrastructure",
+      "department": "Defence",
+      "end_date": "May 2031",
+      "lifetime_cost_million_pounds": 2230.52,
+      "reasons": [
+        "The plan is being redone",
+        "Money isn't settled"
+      ]
+    },
+    {
+      "project": "Armour MBT 2025",
+      "department": "Defence",
+      "end_date": "Oct 2032",
+      "lifetime_cost_million_pounds": 1979.22,
+      "reasons": [
+        "Testing or technical problems",
+        "Supplier problems"
+      ]
+    },
+    {
+      "project": "Next Generation Communication Network",
+      "department": "Defence",
+      "end_date": "Mar 2030",
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "The plan is being redone",
+        "Money isn't settled"
+      ]
+    },
+    {
+      "project": "Marshall",
+      "department": "Defence",
+      "end_date": "Oct 2026",
+      "lifetime_cost_million_pounds": 1997.56,
+      "reasons": [
+        "Waiting for a decision",
+        "Supplier problems"
+      ]
+    },
+    {
+      "project": "Spearcap 3",
+      "department": "Defence",
+      "end_date": "Dec 2047",
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "The plan is being redone",
+        "Waiting for a decision",
+        "Testing or technical problems",
+        "Not enough people"
+      ]
+    },
+    {
+      "project": "New Style of IT Deployed",
+      "department": "Defence",
+      "end_date": "Mar 2029",
+      "lifetime_cost_million_pounds": 1598.79,
+      "reasons": [
+        "The plan is being redone",
+        "Money isn't settled",
+        "Not enough people"
+      ]
+    },
+    {
+      "project": "Armoured Cavalry 2025",
+      "department": "Defence",
+      "end_date": "Mar 2030",
+      "lifetime_cost_million_pounds": 8935.68,
+      "reasons": [
+        "Waiting for a decision",
+        "Testing or technical problems"
+      ]
+    },
+    {
+      "project": "E7 Wedgetail",
+      "department": "Defence",
+      "end_date": "Jul 2030",
+      "lifetime_cost_million_pounds": 2128.05,
+      "reasons": [
+        "Supplier problems",
+        "Not enough people"
+      ]
+    },
+    {
+      "project": "Mine Hunting Capability",
+      "department": "Defence",
+      "end_date": "Mar 2034",
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "No clear reason published"
+      ]
+    },
+    {
+      "project": "Future Combat Air System",
+      "department": "Defence",
+      "end_date": null,
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "Money isn't settled",
+        "Waiting for a decision",
+        "Testing or technical problems"
+      ]
+    },
+    {
+      "project": "Type 31 frigates",
+      "department": "Defence",
+      "end_date": "Jul 2033",
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "Money isn't settled",
+        "Waiting for a decision",
+        "Testing or technical problems"
+      ]
+    },
+    {
+      "project": "Submarine Dismantling",
+      "department": "Defence",
+      "end_date": "Oct 2028",
+      "lifetime_cost_million_pounds": 541.73,
+      "reasons": [
+        "Testing or technical problems",
+        "Supplier problems"
+      ]
+    },
+    {
+      "project": "Prison places: houseblocks and refurbishment",
+      "department": "Justice",
+      "end_date": "Feb 2031",
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "Supplier problems"
+      ]
+    },
+    {
+      "project": "Prison places: Category D",
+      "department": "Justice",
+      "end_date": "Mar 2031",
+      "lifetime_cost_million_pounds": null,
+      "reasons": [
+        "Supplier problems"
+      ]
+    }
+  ]
+}

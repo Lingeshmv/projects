@@ -33,4 +33,5 @@ New requests only go in if something of the same size comes out. The client gets
 | File | What it is |
 |---|---|
 | `booking-app-rescue.xlsx` | Progress against the plan, the release list you can change and the risks |
+| `project.json` | The numbers and risks for anyone who wants to use them in code |
 | `project-page.html` | The full project page with the message to the client. Download it and open it in your browser |

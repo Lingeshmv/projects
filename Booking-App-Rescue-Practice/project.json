@@ -1,0 +1,130 @@
+{
+  "title": "How I'd rescue a late booking app",
+  "type": "Practice project",
+  "added": "2026-12-21",
+  "page": "https://lingeshmv.github.io/projects/booking-app-rescue.html",
+  "note": "The client, the team and the numbers are made up.",
+  "progress": [
+    {
+      "end_of_week": 2,
+      "planned_points": 20,
+      "finished_points": 15
+    },
+    {
+      "end_of_week": 4,
+      "planned_points": 40,
+      "finished_points": 28
+    },
+    {
+      "end_of_week": 6,
+      "planned_points": 60,
+      "finished_points": 42
+    },
+    {
+      "end_of_week": 8,
+      "planned_points": 80,
+      "finished_points": 56
+    },
+    {
+      "end_of_week": 10,
+      "planned_points": 100,
+      "finished_points": null
+    },
+    {
+      "end_of_week": 12,
+      "planned_points": 120,
+      "finished_points": null
+    }
+  ],
+  "points_finished_per_two_weeks": 14,
+  "work_left": [
+    {
+      "item": "Confirm a booking",
+      "points": 8,
+      "in_first_release": true
+    },
+    {
+      "item": "Stop double bookings",
+      "points": 5,
+      "in_first_release": true
+    },
+    {
+      "item": "Daily job list for staff",
+      "points": 8,
+      "in_first_release": true
+    },
+    {
+      "item": "Fix the serious bugs",
+      "points": 6,
+      "in_first_release": true
+    },
+    {
+      "item": "Change or cancel a booking",
+      "points": 6,
+      "in_first_release": true
+    },
+    {
+      "item": "Confirmation text",
+      "points": 5,
+      "in_first_release": true
+    },
+    {
+      "item": "Online payment",
+      "points": 10,
+      "in_first_release": false
+    },
+    {
+      "item": "Live repair tracking",
+      "points": 10,
+      "in_first_release": false
+    },
+    {
+      "item": "Loyalty points",
+      "points": 8,
+      "in_first_release": false
+    },
+    {
+      "item": "Photo upload",
+      "points": 6,
+      "in_first_release": false
+    },
+    {
+      "item": "Reviews",
+      "points": 4,
+      "in_first_release": false
+    },
+    {
+      "item": "Dark theme",
+      "points": 4,
+      "in_first_release": false
+    }
+  ],
+  "first_release_ready": "End of week 14",
+  "full_app_ready": "End of week 20",
+  "risks": [
+    {
+      "risk": "New requests slip in again",
+      "chance": "High",
+      "what_i_would_do": "Size each one. If it goes in, something of the same size comes out and the client agrees to it in writing.",
+      "early_warning": "Someone is working on something that has no ticket"
+    },
+    {
+      "risk": "There are only 4 spare points before week 14",
+      "chance": "Medium",
+      "what_i_would_do": "Check the date every week. If we fall behind, \"change or cancel\" waits and customers phone the shop.",
+      "early_warning": "A sprint ends with fewer than 14 points finished"
+    },
+    {
+      "risk": "The spring campaign can't move",
+      "chance": "Medium",
+      "what_i_would_do": "Run the two-shop pilot in week 12.",
+      "early_warning": "No answer from the client by Tuesday"
+    },
+    {
+      "risk": "Only one developer knows the booking calendar",
+      "chance": "Low",
+      "what_i_would_do": "Pair the two developers on it this sprint and write down how it works.",
+      "early_warning": "Calendar tickets wait for the same person"
+    }
+  ]
+}
